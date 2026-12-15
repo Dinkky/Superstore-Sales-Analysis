@@ -92,29 +92,6 @@ The dashboard provides three slicers:
 
 These filters allow users to explore the dashboard based on their selected criteria.
 
-## Repository Structure
-
-Superstore-Sales-Analysis/
-│
-├── dashboard/
-│   └── Superstore-Sales-Analysis.pbix
-│
-├── screenshots/
-│   ├── dashboard-analysis.png
-│   └── dashboard.png
-│
-├── .gitattributes
-└── README.md
-
-## Folder Description
-
-dashboard/ – Contains the Power BI dashboard file (.pbix).
-screenshots/ – Contains dashboard screenshots and visual representations of the analysis.
-dashboard-analysis.png – Dashboard analysis screenshot.
-dashboard.png – Dashboard overview screenshot.
-.gitattributes – Defines Git attributes and file handling settings.
-README.md – Contains project overview, objectives, tools, KPIs, key insights and documentation.
-
 ## Conclusion
 
 This project demonstrates the use of Microsoft Power BI to transform retail sales data into an interactive business intelligence dashboard.
