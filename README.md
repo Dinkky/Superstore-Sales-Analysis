@@ -1,54 +1,118 @@
 # Superstore Sales Analysis | Power BI Dashboard
 
+An interactive Power BI dashboard built to analyze Superstore sales, profit, product categories, customer segments, and regional performance.
+
 ## Project Overview
-This project focuses on analyzing Superstore sales data to identify business trends, understand profitability, and evaluate customer purchasing patterns.
 
-I built an interactive Power BI dashboard using Superstore data connected through MySQL.
+This project focuses on analyzing the Superstore retail dataset to understand sales and profitability across different regions, product categories, customer segments, and shipping modes.
 
-## Tools & Technologies
-- Microsoft Excel
-- MySQL
-- Microsoft Power BI
-- DAX
+The data is presented through an interactive Power BI dashboard with key performance indicators, charts, and filters to make business performance easier to understand.
 
-## Key Performance Indicators (KPIs)
-- Total Sales: $2.30M
-- Total Profit: $286.24K
-- Total Quantity: 38K
-- Average Discount: 15.62%
-- Total Records: 9,981
+## Dataset
 
-## Dashboard Features
-- Sales Analysis by Region
-- Sales Analysis by Category
-- Profit Analysis by Sub-Category
-- Sales by Customer Segment
-- Sales by Ship Mode
-- Top 10 States by Profit
-- Interactive Region, Category and Segment slicers
+- **Dataset:** Superstore Sales Dataset
+- **Total Records:** 9,981
+- **Total Columns:** 13
+- **Format:** CSV
 
-## Key Insights
-- The West region contributes the highest sales among the four regions.
-- Consumer customers contribute the largest share of sales.
-- Standard Class is the leading shipping mode by sales.
-- Copiers are among the strongest sub-categories in terms of profit.
-- Tables show negative profitability and deserve further investigation.
-- California and New York lead the Top 10 States by Profit visual.
+The dataset includes the following information:
 
-## What I Learned
-- Connecting MySQL data to Power BI.
-- Building interactive dashboards.
-- Creating and formatting KPI cards.
-- Using slicers and visual interactions.
-- Applying filters and analyzing business performance.
-- Presenting data through meaningful visualizations.
+- Ship Mode
+- Segment
+- Country
+- City
+- State
+- Postal Code
+- Region
+- Category
+- Sub-Category
+- Sales
+- Quantity
+- Discount
+- Profit
 
-## Project Files
-- Power BI dashboard: `Dashboard/`
-- Dashboard screenshot: `Screenshots/`
-- Project documentation: `Documentation/`
+## Tools Used
+
+- **Microsoft Power BI** – Dashboard development and data visualization.
+- **CSV** – Dataset storage and input.
+- **GitHub** – Project documentation and version control.
+
+## Project Workflow
+
+1. **Data Collection:** Obtained the Superstore sales dataset in CSV format.
+2. **Data Preparation:** Used the cleaned dataset containing 9,981 records and 13 columns.
+3. **Data Import:** Imported the dataset into Power BI.
+4. **Data Analysis:** Examined sales, profit, quantity, discounts, regions, categories, and customer segments.
+5. **Dashboard Development:** Created KPI cards, charts, and interactive slicers.
+6. **Visualization:** Designed a dashboard to present business performance in a clear and understandable format.
+
+## Dashboard Preview
+
+The following screenshots showcase the Superstore Sales Analysis dashboard and its visual representation of sales and profitability.
+
+### Overall Dashboard
+
+![Superstore Sales Dashboard](screenshots/dashboard.png)
+
+### Detailed Dashboard View
+
+![Superstore Sales Analysis - Detailed View](screenshots/dashboard-analysis.png)
+
+
+## Dashboard Highlights
+
+### Key Performance Indicators (KPIs)
+
+| Metric           | Dashboard Value |
+| ---------------- | --------------: |
+| Total Sales      |           2.30M |
+| Total Profit     |        $286.24K |
+| Total Quantity   |             38K |
+| Average Discount |          15.62% |
+| Total Records    |           9,981 |
+
+### Visualizations
+
+The dashboard includes:
+
+- **Sales by Region:** Compares sales performance across four regions.
+- **Profit by Sub-Category:** Shows profit distribution across product sub-categories.
+- **Top 10 States by Profit:** Identifies the highest-performing states.
+- **Sales by Category:** Displays sales contribution from different product categories.
+- **Sales by Customer Segment:** Compares Consumer, Corporate, and Home Office segments.
+- **Sales by Ship Mode:** Analyzes sales across different shipping methods.
+
+### Interactive Filters
+
+The dashboard provides three slicers:
+
+- Region
+- Category
+- Segment
+
+These filters allow users to explore the dashboard based on their selected criteria.
+
+## Repository Structure
+
+```text
+Superstore-Sales-Analysis/
+│
+├── dashboard/
+│
+├── screenshots/
+│   └── dashboard.webp
+│
+└── README.md
+```
 
 ## Conclusion
-This project helped me gain practical experience in data analysis, database connectivity, data visualization, and extracting business insights from data.
 
-I look forward to building more projects and strengthening my skills in Data Analytics.
+This project demonstrates the use of Microsoft Power BI to transform retail sales data into an interactive business intelligence dashboard.
+
+It provides a clear view of sales performance, profitability, product categories, customer segments, and regional trends, helping users explore business data and understand key performance indicators.
+
+---
+
+**Project:** Superstore Sales Analysis
+**Domain:** Data Analytics / Business Intelligence
+**Visualization Tool:** Microsoft Power BI
