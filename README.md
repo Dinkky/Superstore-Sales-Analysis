@@ -94,16 +94,26 @@ These filters allow users to explore the dashboard based on their selected crite
 
 ## Repository Structure
 
-```text
 Superstore-Sales-Analysis/
 │
 ├── dashboard/
+│   └── Superstore-Sales-Analysis.pbix
 │
 ├── screenshots/
-│   └── dashboard.webp
+│   ├── dashboard-analysis.png
+│   └── dashboard.png
 │
+├── .gitattributes
 └── README.md
-```
+
+## Folder Description
+
+dashboard/ – Contains the Power BI dashboard file (.pbix).
+screenshots/ – Contains dashboard screenshots and visual representations of the analysis.
+dashboard-analysis.png – Dashboard analysis screenshot.
+dashboard.png – Dashboard overview screenshot.
+.gitattributes – Defines Git attributes and file handling settings.
+README.md – Contains project overview, objectives, tools, KPIs, key insights and documentation.
 
 ## Conclusion
 
