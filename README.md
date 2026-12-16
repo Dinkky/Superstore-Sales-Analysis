@@ -30,12 +30,21 @@ The dataset includes the following information:
 - Quantity
 - Discount
 - Profit
+## Tools & Technologies
 
-## Tools Used
+| Tool / Technology | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and data visualization |
+| CSV | Dataset storage and input format |
+| GitHub | Project documentation and version control |
 
-- **Microsoft Power BI** – Dashboard development and data visualization.
-- **CSV** – Dataset storage and input.
-- **GitHub** – Project documentation and version control.
+### Power BI Features Used
+- KPI Cards
+- Bar Charts
+- Donut Chart
+- Interactive Slicers
+- Data Filtering
+- Data Visualization
 
 ## Project Workflow
 
